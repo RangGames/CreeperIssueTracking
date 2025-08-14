@@ -33,10 +33,13 @@ yarn-error.log*
 
 # Local env files
 .env
+.env.*
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
+apps/*/.env
+apps/*/.env.*
 
 # Vercel
 .vercel
@@ -95,3 +98,49 @@ dev-editor
 # Redis
 *.rdb
 *.rdb.gz
+
+# Docker volumes and data
+pgdata/
+redisdata/
+uploads/
+rabbitmq_data/
+
+# Secrets and credentials
+*.pem
+*.key
+*.crt
+*.p12
+credentials.json
+secrets.json
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+__pycache__/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
